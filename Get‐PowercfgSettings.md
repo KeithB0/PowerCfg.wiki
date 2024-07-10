@@ -15,9 +15,9 @@ Get-PowercfgSettings
    [-ComputerName <String>]
    [<CommonParameters>]
 ```
-# DESCRIPTION
+# Description
 Can list power schemes, list subgroups of a selected power scheme, and list settings of subgroups as well as their available and current settings.
-# EXAMPLE 1: List power schemes
+# Example 1: List power schemes
 ```powershell
 Get-PowercfgSettings -List
 ```
@@ -31,13 +31,13 @@ Power saver             False
 ```
 All available power plans will be listed. As where cmd's active scheme is marked with a `*`, this one uses boolean values where only one can be **True**.  
 Output data type is PowerCfgPlan
-# EXAMPLE 2: List SubGroups of a specified power scheme
+# Example 2: List SubGroups of a specified power scheme
 ```powershell
 Get-PowercfgSettings -PowerScheme Balanced
 ```
 Outputs the table of available subgroups for that power scheme. The **Settings** column is a list of objects where the actual setting values can be shown for any specified subgroup.  
 Output data type is PowerCfgSubGroup
-# EXAMPLE 3: List Settings of a specified subgroup on a remote computer
+# Example 3: List Settings of a specified subgroup on a remote computer
 ```powershell
 Get-PowercfgSettings -ComputerName $computerName -PowerScheme "High Performance" -SubGroup Sleep
 ```
@@ -94,12 +94,12 @@ Selects a single specified setting to show of those available in the subgroup. U
 |Default value| |
 |Accept pipeline input?|false|
 |Accept wildcard characters?|false|
-# INPUTS
+# Inputs
 [Switch]List  
 [String]ComputerName  
 [String]PowerScheme  
 [String]SubGroup  
-# OUTPUTS
+# Outputs
 [Array]  
 [Hashtable]  
 [PowerCfgSetting]  
